@@ -18,7 +18,7 @@ router.post("/register", async (req, res) => {
 
     res.json({ msg: "Usuario registrado correctamente" });
   } catch (error) {
-     console.error(error); // 👈 imprime el error en la consola
+     console.error(error); 
      res.status(500).json({ msg: "Error interno del servidor", error: error.message });
   }
 });
